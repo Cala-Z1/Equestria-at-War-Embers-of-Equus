@@ -56,12 +56,6 @@
 				tooltip = CRY_depression_down_up_tt
 			}
 			custom_effect_tooltip = tab_tt
-			custom_effect_tooltip = CRY_somabra_scare_tt
-			add_to_variable = {
-				CRY_Sombra_stability_factor = -0.1
-				tooltip = CRY_somabra_scare_Stab_tt
-			}
-			custom_effect_tooltip = tab_tt
 			custom_effect_tooltip = CRY_five_year_plan_tt
 			add_to_variable = {
 				CRY_five_year_plan_consumer_goods_expected_value_variable = 0.02
@@ -70,6 +64,16 @@
 			add_to_variable = {
 				CRY_production_speed_industrial_complex_factor_variable = 0.1
 				tooltip = CRY_production_speed_civ_factory_factor_variable_tt
+			}
+			add_to_variable = {
+				CRY_five_year_plan_resources_gain_efficiency_variable = 0.10
+				tooltip = CRY_five_year_resource_tt
+			}
+			custom_effect_tooltip = tab_tt
+			custom_effect_tooltip = CRY_somabra_scare_tt
+			add_to_variable = {
+				CRY_Sombra_stability_factor = -0.1
+				tooltip = CRY_somabra_scare_Stab_tt
 			}
 			if = {
 				limit = {
@@ -478,6 +482,8 @@
 				CRY_research_speed_factor_variable = 0.05
 			}
 			custom_effect_tooltip = civ_industrial_academy_tt
+			custom_effect_tooltip = tab_tt 
+			show_ideas_tooltip = amethyst_university		
 		}
 	}
 	focus = {
@@ -912,6 +918,7 @@
 				add_to_variable = {great_depression_var = 1}
 				add_to_variable = {CRY_production_speed_arms_factory_factor_variable = 0.2}
 				add_to_variable = {CRY_production_speed_industrial_complex_factor_variable = -0.1}
+				add_to_variable = {CRY_five_year_plan_resources_gain_efficiency_variable = -0.15}
 				add_to_variable = {CRY_Sombra_stability_factor = 0.15}
 				custom_effect_tooltip = tab_tt
 				random_core_state = {
@@ -927,6 +934,7 @@
 				add_to_variable = {great_depression_var = 2}
 				add_to_variable = {CRY_production_speed_arms_factory_factor_variable = 0.1}
 				add_to_variable = {CRY_production_speed_industrial_complex_factor_variable = -0.2}
+				add_to_variable = {CRY_five_year_plan_resources_gain_efficiency_variable = -0.15}
 				add_to_variable = {CRY_Sombra_stability_factor = 0.1}
 				custom_effect_tooltip = tab_tt
 				random_core_state = {
@@ -1072,7 +1080,6 @@
 			add_manpower = 100000
 			custom_effect_tooltip = tab_tt
 			custom_effect_tooltip = CRY_factory_pp_result
-			tooltip = CRY_factory_pp_result
     			set_temp_variable = {
        				 CRY_factory_pp = num_of_factories
     				}
@@ -1255,7 +1262,7 @@
 			add_to_variable = {
 				great_depression_var = 1
 				tooltip = CRY_depression_level_up_tt
-			}
+			}qq
 			custom_effect_tooltip = tab_tt
 			add_equipment_to_stockpile = {
 				type = motorized_equipment_1
@@ -1562,6 +1569,8 @@
 				custom_effect_tooltip = tab_tt
 				custom_effect_tooltip = crisis_level_civ_gain_tt
 			}
+			custom_effect_tooltip = tab_tt
+			show_ideas_tooltip = amethyst_university
 		}
 	}
 	focus = {
@@ -1854,7 +1863,7 @@
 	}
 	focus = {
 		id = mfac_armoured_manufacturing
-		icon = Placeholder
+		icon = GFX_focus_generic_mass_production
 		cost = 5
 		prerequisite = {
 			focus = mfac_siege_corps
@@ -1881,7 +1890,7 @@
 	}
 	focus = {
 		id = mfac_mass_enchantment
-		icon = Placeholder
+		icon = GFX_goal_generic_fortify_city
 		cost = 5
 		mutually_exclusive = { focus = mfac_strike_force_equipment }
 		prerequisite = {
@@ -1890,7 +1899,58 @@
 		x = 46
 		y = 11
 		completion_reward = { 
-
+			343 = {
+				add_building_construction = {
+					type = bunker
+					level = 2
+        			instant_build = yes
+        			province = 509		
+				}
+				add_building_construction = {
+        			type = bunker
+        			level = 2
+        			instant_build = yes
+        			province = 6503		
+				}
+			}
+			139 = {
+				add_building_construction = {
+        			type = bunker
+        			level = 2
+        			instant_build = yes
+        			province = 11259		
+				}
+				add_building_construction = {
+        			type = bunker
+        			level = 2
+        			instant_build = yes
+        			province = 6220		
+				}
+				add_building_construction = {
+        			type = bunker
+        			level = 2
+        			instant_build = yes
+        			province = 10448		
+				}
+				add_building_construction = {
+        			type = bunker
+        			level = 2
+        			instant_build = yes
+        			province = 13309		
+				}
+				add_building_construction = {
+        			type = bunker
+        			level = 2
+        			instant_build = yes
+        			province = 12437		
+				}
+				add_building_construction = {
+        			type = bunker
+        			level = 2
+        			instant_build = yes
+        			province = 11277	
+				}
+			}
 		}
 	}
 	focus = {
@@ -1916,7 +1976,7 @@
 				tooltip = CRY_five_year_output_tt
 			}
 			add_to_variable = {
-				CRY_five_year_plan_resources_gain_efficiency_variable = 0.10
+				CRY_five_year_plan_resources_gain_efficiency_variable = 0.05
 				tooltip = CRY_five_year_resource_tt
 			}		}
 	}
@@ -2104,8 +2164,8 @@
 		completion_reward = {
 		    unlock_decision_tooltip = {
         		decision = CRY_succesful_Crystalling
-        		show_effect_tooltip = yes
-        		show_modifiers = yes
+        		show_effect_tooltip = no
+        		show_modifiers = no
     		}			
 			custom_override_tooltip = {
 			add_dynamic_modifier = {modifier = CRY_Crystalling_modifier}
@@ -2134,7 +2194,7 @@
 			custom_effect_tooltip = tab_tt
 			add_political_power = 200
 			custom_effect_tooltip = tab_tt
-CRY_update_ui_effect =yes
+			CRY_update_ui_effect =yes
 			CRY_great_depression_level_set_idea = yes
 		 }
 	}
@@ -2150,8 +2210,8 @@ CRY_update_ui_effect =yes
 		completion_reward = {
 		    unlock_decision_tooltip = {
         		decision = CRY_Grand_festival
-        		show_effect_tooltip = yes
-        		show_modifiers = yes
+        		show_effect_tooltip = no
+        		show_modifiers = no
     		}	
 		 }
 	}
@@ -2671,7 +2731,27 @@ CRY_update_ui_effect =yes
 		cost = 5
 		x = 65
 		y = 0
-		completion_reward = { }
+		completion_reward = { 
+			swap_ideas = {
+				remove_idea = crystal_buff
+				add_idea = crystal_buff_2
+			}
+			custom_effect_tooltip = tab_tt
+			random_owned_state = { 
+				add_building_construction = {
+					type = arms_factory 
+					level = 1
+					instant_build = yes 
+				}
+			}
+			random_owned_state = { 
+				add_building_construction = {
+					type = arms_factory 
+					level = 1
+					instant_build = yes 
+				}
+			}
+		}
 	}
 	focus = {
 		id = The_Empire's_Shield

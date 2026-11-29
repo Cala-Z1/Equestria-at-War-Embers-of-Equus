@@ -244,7 +244,7 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			picture = EQS_harmonic_stagnation2
+			picture = HEL_focusing_on_land_production
 			equipment_bonus = {
         		infantry_equipment = {
             		build_cost_ic = -0.07
@@ -280,10 +280,10 @@ ideas = {
 	country = {
 		Sombra_Scare = {
 			allowed = {
-				allways = no 
+				always = no 
 			}
 			available = {
-				allways = yes
+				always = yes
 			}
 			removal_cost = -1
 			picture = EQS_harmonic_stagnation2
@@ -303,11 +303,39 @@ ideas = {
 			removal_cost = -1
 			picture = CRY_communist_crystals
 			modifier = {
+				max_command_power = -70
+				political_power_gain = -0.2 
 				experience_gain_army = 0.02
-				out_of_supply_factor = -0.1
-				supply_consumption_factor = -0.10
+				out_of_supply_factor = 0.1
+				supply_consumption_factor = 0.10
 				winter_attrition_factor = -1
-				max_dig_in = 3
+				max_dig_in = -3
+				army_fuel_consumption_factor = 0.10
+				army_attack_factor = -0.075
+				army_defence_factor = -0.075
+			}
+		}
+		crystal_buff_2 = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			picture = CRY_communist_crystals
+			modifier = {
+				max_command_power = -10
+				political_power_gain = -0.05
+				experience_gain_army = 0.02
+				out_of_supply_factor = 0.1
+				supply_consumption_factor = 0.10
+				military_industrial_organization_funds_gain = 0.20
+				winter_attrition_factor = -1
+				max_dig_in = -3
+				army_fuel_consumption_factor = 0.10
+				army_attack_factor = -0.075
+				army_defence_factor = -0.075
 			}
 		}
 	}
@@ -334,7 +362,7 @@ ideas = {
 				always = no
 			}
 			removal_cost = -1
-			picture = CRY_five_year_plan
+			picture = CRY_austerity_measures
 		}
 	}
 	country = {
@@ -381,7 +409,7 @@ ideas = {
 				always = no
 			}
 			removal_cost = -1
-			picture = generic_productive_factories
+			picture = generic_research_increase
 			modifier = {
 				research_speed_factor = 0.20
 			}
@@ -434,6 +462,32 @@ ideas = {
 				tag = CRY
 			}
 			traits = { captain_of_industry }
+		}
+	}
+	industrial_concern = {
+		amethyst_university = {
+			picture = CRY_amethyst_university
+			available = {
+				OR = {
+					has_completed_focus = civ_industrial_academy
+					has_completed_focus = mfac_research_development
+				}
+			}
+			allowed = {
+				tag = CRY 
+			}
+			cost = 100
+			traits = { research_coordinator }
+		}
+	}
+	aircraft_research = {
+		name = {
+			picture = CRY_darkar_design
+			allowed = {
+				tag = CRY
+			}
+			cost = 100
+			traits = { naval_research_trait } 
 		}
 	}
 }

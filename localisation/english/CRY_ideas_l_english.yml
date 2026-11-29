@@ -24,3 +24,5 @@
  CRY_Sombra_Scarce_modifier:0 "Sombra Scare"
  closed_market:0 "Closed Crystal Market"
  closed_market_desc:0 "The Crystal Empire restricts foreign access to its markets and resources. What we mine, we keep. What we produce, we consume. It is an isolationist policy that limits trade income, but it ensures that the Empire's precious crystal resources remain in crystal hooves — and out of the grasp of outside powers."
+ crystal_buff_1:0 "$crystal_buff$"
+ crystal_buff_1_desc:0 "$crystal_buff_desc$"

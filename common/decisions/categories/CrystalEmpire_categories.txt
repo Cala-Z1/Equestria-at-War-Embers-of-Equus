@@ -17,7 +17,7 @@ CRY_crisis_management_system_cat = {
 	 visible = {
 		tag = CRY
 	 }
-	priority = 120
+	priority = 3
 }
 CRY_Five_year_plan_cat = {
 	icon = {generic_construction}

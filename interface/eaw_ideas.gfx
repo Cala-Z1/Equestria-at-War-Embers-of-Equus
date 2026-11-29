@@ -12234,10 +12234,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/CRY/COM/CRY_COM_crystals.dds"
 	}
 	spriteType = {
-		name = "GFX_idea_CRY_five_year_plan"
-		texturefile = "gfx/interface/ideas/CRY/COM/CRY_COM_five_year_plan.dds"
-	}
-	spriteType = {
 		name = "GFX_idea_CRY_ministry_of_defense"
 		texturefile = "gfx/interface/ideas/CRY/COM/CRY_COM_ministry_of_defense.dds"
 	}

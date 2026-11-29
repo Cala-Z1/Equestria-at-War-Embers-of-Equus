@@ -108,9 +108,9 @@ NDefines.NCountry.AIR_SCORE_MULTIPLIER = 0					-- Based on number of planes (whi
 NDefines.NCountry.INDUSTRY_SCORE_MULTIPLIER = 0				-- Based on number of factories.
 NDefines.NCountry.PROVINCE_SCORE_MULTIPLIER = 0				-- Based on number of controlled provinces.
 NDefines.NCountry.POPULATION_YEARLY_GROWTH_BASE = 0
-NDefines.NCountry.STARTING_COMMAND_POWER = 100.0
-NDefines.NCountry.BASE_MAX_COMMAND_POWER = 200
-NDefines.NCountry.BASE_MAX_COMMAND_POWER = 500
+NDefines.NCountry.STARTING_COMMAND_POWER = 20.0
+NDefines.NCountry.BASE_MAX_COMMAND_POWER = 100.0
+NDefines.NCountry.BASE_MAX_COMMAND_POWER = 100.0
 ---------------------------------------------------------------
 NDefines.NNavy.SHORE_BOMBARDMENT_CAP=0.15
 NDefines.NNavy.TRAINING_ACCIDENT_CHANCES = 0						-- down from 0.02 | Chances one ship get damage each hour while on training 		 0.0001	
@@ -153,8 +153,8 @@ NDefines.NMilitary.CORPS_COMMANDER_DIVISIONS_CAP = 50
 NDefines.NMilitary.FIELD_MARSHAL_DIVISIONS_CAP = 50
 NDefines.NMilitary.XP_GAIN_PER_OVERRUN_UNIT = 0
 NDefines.NMilitary.XP_GAIN_FOR_SHATTERING = 0
-NDefines.NMilitary.MAX_DIVISION_SUPPORT_HEIGHT = 6 -- WAS 5 | We added one more support company as it feels necessary for quality tank or infantry divisions -Thrasymachus
-NDefines.NMilitary.MAX_DIVISION_BRIGADE_HEIGHT = 6		-- Max height of regiments in division designer
+NDefines.NMilitary.MAX_DIVISION_SUPPORT_HEIGHT = 7 -- WAS 5 | We added one more support company as it feels necessary for quality tank or infantry divisions -Thrasymachus
+NDefines.NMilitary.MAX_DIVISION_BRIGADE_HEIGHT = 4		-- Max height of regiments in division designer
 NDefines.NMilitary.BATALION_CHANGED_EXPERIENCE_DROP = 0.0
 NDefines.NMilitary.BATALION_NOT_CHANGED_EXPERIENCE_DROP = 0.0
 

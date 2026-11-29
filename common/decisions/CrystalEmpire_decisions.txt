@@ -1,4 +1,13 @@
 CRY_crisis_management_system_cat = {
+	tab_hold = {
+		custom_cost_text = nothing_tt 
+		available = {always = no}
+		custom_cost_trigger = {
+			ROOT = {
+				has_political_power > 99999999
+			}
+		}
+	}
 	Sombra_Scare_1 = {
 		days_remove = 1
 		available = {has_completed_focus = Find_The_Sombra_Supporters}
