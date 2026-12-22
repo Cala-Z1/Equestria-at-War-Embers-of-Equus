@@ -55,6 +55,27 @@
  radio_equipment_0_desc:0 ""
  special_equipment_0:0 "Special Forces Equipment"
  special_equipment_0_desc:0 ""
+ magic_special_equipment_1:0 "Magical Special Equipment"
+ magic_special_equipment_1_desc:0 "Magical Special Equipment"
+ magic_special_equipment:0 "Magical Special Equipment"
+ magic_special_equipment_desc:0 "Magical Special Equipment"
+ magical_aa_equipment_1:0 "Aetheric Flak Cannon"
+ magical_aa_equipment_1_desc:0 "Continued refinements to the aetheric flak design have produced a dependable anti-aircraft gun that can track fast and erratic targets. Enchanted shells with proximity-detonating aether cores fill the sky with arcane fragments, and a single unicorn gunner steers the targeting spell through a crystal focus. In order to avoid the overheating that plagued earlier models, the rate of fire is considerably lower than that of conventional flak guns. However, its accuracy is far greater, and it is a deadly deterrent to any pilot who ventures too close."
+ magical_anit_tank_equipment_1:0 "Runic Lance Cannon"
+ magical_anit_tank_equipment_1_desc:0 "After extensive testing, the problems of the early runic designs have been largely overcome. The runic lance cannon fires slugs inscribed with shattering runes that unravel armor on impact, and a reinforced barrel now dissipates the magical buildup between shots. Though the gun's rate of fire is still lower than that of mundane anti-tank guns, it is stable enough for regular combat use and is capable of stopping even the heaviest tanks in service."
+ magical_artillery_equipment_1:0 "Arcane Siege Howitzer"
+ magical_artillery_equipment_1_desc:0 "Continued development of the arcane siege howitzer has produced a practical and reliable artillery piece. Telekinetic loading and spell-guided shell trajectories allow crews to deliver accurate, sustained barrages against fortified positions well beyond the reach of conventional guns. In order to keep the aiming enchantments stable, the gun fires at a slower pace than standard howitzers. However, its range, accuracy, and destructive power more than make up for it, and it is an excellent addition to any army's artillery arm."
+ magical_aa_equipment:0 "Magical Anti Air"
+ magical_aa_equipment_desc:0 ""
+ magical_anit_tank_equipment:0 "Magical Anit Tank"
+ magical_anit_tank_equipment_desc:0 ""
+ magical_artillery_equipment:0 "Magical Howitzers"
+ magical_artillery_equipment_desc:0 ""
+ Magical_anti_tank_brigade:0 "Magical Anti Tank Battalion"
+ Magical_aa_brigade:0 "Magical Anti Air Battalion"
+ Magical_artillery_brigade:0 "Magical Artillery Battalion"
+
+
 
  ## Modules ## 
  high_octane_fuel_small:0 "High Octane Fuel"
@@ -73,7 +94,7 @@
  ammunition_1_desc:0 ""
  ammunition_2_desc:0 ""
  ammunition_3_desc:0 ""
- 
+ SP_magical_anti_tank:0 "Experimental Magical Artillery"
  ## Unit names ##
  volkssturm_infantry:0 "Light Infantry"
  volkssturm_infantry_desc:0 "Fast-moving infantry suited to a wide range of terrain."

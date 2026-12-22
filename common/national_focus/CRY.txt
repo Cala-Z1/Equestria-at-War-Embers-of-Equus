@@ -143,6 +143,7 @@
 		y = 2
 		completion_reward = {
 			146 = {
+				add_extra_state_shared_building_slots = 3 
 				add_building_construction = {
 				type = industrial_complex
 				level = 3
@@ -150,6 +151,7 @@
 				}
 			}
 			145 = {
+				add_extra_state_shared_building_slots = 3 
 				add_building_construction = {
 					type = industrial_complex
 					level = 3 
@@ -204,6 +206,7 @@
 		y = 4
 		completion_reward = {
 			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3 
 				add_building_construction = {
 					type = industrial_complex
 					level = 3
@@ -232,6 +235,7 @@
 		y = 4
 		completion_reward = { 
 			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = industrial_complex
 					level = 3
@@ -271,6 +275,7 @@
 			add_research_slot = 1
 			custom_effect_tooltip = tab_tt
 			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = arms_factory 
 					level = 1
@@ -278,6 +283,7 @@
 				}
 			}
 			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = arms_factory 
 					level = 1
@@ -285,6 +291,7 @@
 				}
 			}
 			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = arms_factory 
 					level = 1
@@ -292,6 +299,7 @@
 				}
 			}
 			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = arms_factory 
 					level = 1
@@ -321,6 +329,7 @@
 		y = 5
 		completion_reward = {
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
 					level = 2
@@ -328,6 +337,7 @@
 				}
 			}
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
 					level = 2
@@ -335,6 +345,7 @@
 				}
 			}
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
 					level = 2
@@ -384,6 +395,7 @@
 					has_completed_focus = Strike_at_Sombra_Supporters
 				}
 				random_core_state = {
+					add_extra_state_shared_building_slots = 3
 					add_building_construction = {
 						type = industrial_complex
 						level = 3
@@ -391,6 +403,7 @@
 					}
 				}
 				random_core_state = {
+					add_extra_state_shared_building_slots = 3
 					add_building_construction = {
 						type = industrial_complex
 						level = 3
@@ -398,6 +411,7 @@
 					}
 				}
 				random_core_state = {
+					add_extra_state_shared_building_slots = 3
 					add_building_construction = {
 						type = industrial_complex
 						level = 3
@@ -421,6 +435,7 @@
 			}
 			else = {
 				random_core_state = {
+					add_extra_state_shared_building_slots = 3
 					add_building_construction = {
 						type = industrial_complex
 						level = 3
@@ -428,6 +443,7 @@
 					}
 				}
 				random_core_state = {
+					add_extra_state_shared_building_slots = 3
 					add_building_construction = {
 						type = industrial_complex
 						level = 3
@@ -435,6 +451,7 @@
 					}
 				}
 				random_core_state = {
+					add_extra_state_shared_building_slots = 3
 					add_building_construction = {
 						type = industrial_complex
 						level = 3
@@ -496,6 +513,26 @@
 		x = 35
 		y = 7
 		completion_reward = {
+			if = {		
+				limit = {check_variable = {great_depression_var < 3 }}
+				add_to_variable = {great_depression_var = 2}
+				custom_effect_tooltip = mfac_crystal_armour_division_1_tt
+				custom_effect_tooltip = tab_tt
+				add_popularity = {
+					ideology = democratic
+					popularity = 0.1
+				}
+			}		
+			else_if = {
+				limit = {check_variable = {great_depression_var > 2}}
+				custom_effect_tooltip = mfac_crystal_armour_division_2_tt
+				custom_effect_tooltip = tab_tt
+				add_popularity = {
+					ideology = communism
+					popularity = 0.15
+				}
+			}
+				custom_effect_tooltip = tab_tt	
 			add_to_variable = {
 				industrial_surplus = 2
 				tooltip = industrial_surplus_up_2_tt
@@ -543,6 +580,7 @@
 		y = 7
 		completion_reward = {
 			random_core_state = {
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = industrial_complex
 					level = 3
@@ -550,6 +588,7 @@
 				}
 			}
 			random_core_state = {
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = industrial_complex
 					level = 3
@@ -557,6 +596,7 @@
 				}
 			}
 			random_core_state = {
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = industrial_complex
 					level = 3
@@ -589,6 +629,7 @@
 		y = 8
 		completion_reward = {
 			64 = {
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = infrastructure 
 					instant_build = yes
@@ -596,6 +637,7 @@
 				}
 			}
 			55 = {
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = infrastructure 
 					instant_build = yes
@@ -603,11 +645,18 @@
 				}
 			}
 			77 = {
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = infrastructure 
 					instant_build = yes
 					level = 3
 				}
+			}
+			custom_effect_tooltip = tab_tt
+			custom_effect_tooltip = CRY_five_year_plan_tt
+			add_to_variable = {
+				CRY_five_year_plan_resources_gain_efficiency_variable = 0.05
+				tooltip = CRY_five_year_growth_tt
 			}
 		 }
 	}
@@ -625,6 +674,7 @@
 		y = 8
 		completion_reward = { 
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
 					instant_build = yes
@@ -632,6 +682,7 @@
 				}
 			}
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
 					instant_build = yes
@@ -667,6 +718,7 @@
 			}
 			custom_effect_tooltip = tab_tt
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
 					level = 2
@@ -674,6 +726,7 @@
 				}
 			}
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
 					level = 2
@@ -701,10 +754,10 @@
 			}
 			custom_effect_tooltip = tab_tt
 			add_to_variable = {
-				CRY_production_speed_industrial_complex_factor_variable = -0.5
+				CRY_production_speed_industrial_complex_factor_variable = -0.4
 			}
 			add_to_variable = {
-				CRY_production_speed_arms_factory_factor_variable = 0.6
+				CRY_production_speed_arms_factory_factor_variable = 0.45
 			}
 			custom_effect_tooltip = civ_second_push_tt
 			custom_effect_tooltip = tab_tt
@@ -736,6 +789,7 @@
 		completion_reward = {
 			custom_effect_tooltip = civ_heart_economy_a_tt
 			random_core_state = {
+				add_extra_state_shared_building_slots = 10
 				add_building_construction = {
 					type = industrial_complex
 					level = 4
@@ -748,6 +802,7 @@
 				}
 			}
 			random_core_state = {
+				add_extra_state_shared_building_slots = 10
 				add_building_construction = {
 					type = industrial_complex
 					level = 4
@@ -760,6 +815,7 @@
 				}
 			}
 			random_core_state = {
+				add_extra_state_shared_building_slots = 10
 				add_building_construction = {
 					type = industrial_complex
 					level = 4
@@ -922,6 +978,7 @@
 				add_to_variable = {CRY_Sombra_stability_factor = 0.15}
 				custom_effect_tooltip = tab_tt
 				random_core_state = {
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = industrial_complex 
 						level = 4
@@ -938,6 +995,7 @@
 				add_to_variable = {CRY_Sombra_stability_factor = 0.1}
 				custom_effect_tooltip = tab_tt
 				random_core_state = {
+					add_extra_state_shared_building_slots = 2
 					add_building_construction = {
 						type = industrial_complex 
 						level = 2
@@ -982,6 +1040,7 @@
 					has_completed_focus = Subordination
 				}
 				random_core_state = {
+					add_extra_state_shared_building_slots = 2
 					add_building_construction = {
 						type = arms_factory
 						level = 2
@@ -989,6 +1048,7 @@
 					}				
 				}
 				random_core_state = {
+					add_extra_state_shared_building_slots = 2
 					add_building_construction = {
 						type = arms_factory
 						level = 2
@@ -1056,6 +1116,7 @@
 			}
 			custom_effect_tooltip = tab_tt
 			random_core_state = {
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = arms_factory 
 					level = 4 
@@ -1108,7 +1169,6 @@
 					remove_building = {
 						type = arms_factory
 						level = 2
-						instant_build = yes 
 					}
 			}
 		}
@@ -1134,6 +1194,7 @@
 			}
 			custom_effect_tooltip = tab_tt 
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
 					level = 2
@@ -1141,6 +1202,7 @@
 				}
 			}
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
 					level = 2
@@ -1148,6 +1210,7 @@
 				}
 			}
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
 					level = 2
@@ -1219,6 +1282,7 @@
 			}
 			custom_effect_tooltip = tab_tt
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
 					level = 2
@@ -1226,6 +1290,7 @@
 				}
 			}
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
 					level = 2
@@ -1233,6 +1298,7 @@
 				}
 			}	
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex 
 					level = 2
@@ -1262,7 +1328,7 @@
 			add_to_variable = {
 				great_depression_var = 1
 				tooltip = CRY_depression_level_up_tt
-			}qq
+			}
 			custom_effect_tooltip = tab_tt
 			add_equipment_to_stockpile = {
 				type = motorized_equipment_1
@@ -1360,6 +1426,7 @@
 			add_research_slot = 1
 			custom_effect_tooltip = tab_tt
 			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = arms_factory 
 					level = 1
@@ -1367,6 +1434,7 @@
 				}
 			}
 			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = arms_factory 
 					level = 1
@@ -1374,6 +1442,7 @@
 				}
 			}
 			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = arms_factory 
 					level = 1
@@ -1381,6 +1450,7 @@
 				}
 			}
 			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = arms_factory 
 					level = 1
@@ -1469,6 +1539,7 @@
 			}
 			custom_effect_tooltip = tab_tt
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory 
 					level = 2 
@@ -1476,6 +1547,7 @@
 				}
 			}
 			random_core_state = {
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory 
 					level = 2 
@@ -1488,6 +1560,7 @@
 					check_variable = {CRY_crisis_level < 35} 
 				}
 				random_core_state = {
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = industrial_complex
 						level = 4
@@ -1495,6 +1568,7 @@
 					}
 				}
 				random_core_state = {
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = industrial_complex
 						level = 4
@@ -1546,6 +1620,7 @@
 					check_variable = {CRY_crisis_level < 35} 
 				}
 				random_core_state = {
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = industrial_complex
 						level = 4
@@ -1553,6 +1628,7 @@
 					}
 				}
 				random_core_state = {
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = industrial_complex
 						level = 4
@@ -1633,6 +1709,7 @@
 				custom_effect_tooltip = mfac_advanced_weapons_both_tt
 				custom_effect_tooltip = tab_tt
 				random_core_state = {
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = arms_factory 
 						level = 4
@@ -1640,6 +1717,7 @@
 					}
 				}
 				random_core_state = {
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = arms_factory 
 						level = 4
@@ -1685,6 +1763,7 @@
 				custom_effect_tooltip = mfac_advanced_weapons_depression_tt
 				custom_effect_tooltip = tab_tt
 				random_core_state = {
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = arms_factory 
 						level = 4
@@ -1692,6 +1771,7 @@
 					}
 				}
 				random_core_state = {
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = arms_factory 
 						level = 4
@@ -1902,13 +1982,13 @@
 			343 = {
 				add_building_construction = {
 					type = bunker
-					level = 2
+					level = 4
         			instant_build = yes
         			province = 509		
 				}
 				add_building_construction = {
         			type = bunker
-        			level = 2
+        			level = 4
         			instant_build = yes
         			province = 6503		
 				}
@@ -1916,37 +1996,37 @@
 			139 = {
 				add_building_construction = {
         			type = bunker
-        			level = 2
+        			level = 4
         			instant_build = yes
         			province = 11259		
 				}
 				add_building_construction = {
         			type = bunker
-        			level = 2
+        			level = 4
         			instant_build = yes
         			province = 6220		
 				}
 				add_building_construction = {
         			type = bunker
-        			level = 2
+        			level = 4
         			instant_build = yes
         			province = 10448		
 				}
 				add_building_construction = {
         			type = bunker
-        			level = 2
+        			level = 4
         			instant_build = yes
         			province = 13309		
 				}
 				add_building_construction = {
         			type = bunker
-        			level = 2
+        			level = 4
         			instant_build = yes
         			province = 12437		
 				}
 				add_building_construction = {
         			type = bunker
-        			level = 2
+        			level = 4
         			instant_build = yes
         			province = 11277	
 				}
@@ -2080,6 +2160,7 @@
 			add_ideas = tot_economic_mobilisation
 			custom_effect_tooltip = tab_tt
 			random_owned_state = {
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = arms_factory
 					level = 4
@@ -2087,6 +2168,7 @@
 				}
 			}
 			random_owned_state = {
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = arms_factory
 					level = 4
@@ -2094,6 +2176,7 @@
 				}
 			}
 			random_owned_state = {
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = arms_factory
 					level = 4
@@ -2101,6 +2184,7 @@
 				}
 			}
 			random_owned_state = {
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = arms_factory
 					level = 4
@@ -2387,6 +2471,7 @@
 				}
 				custom_effect_tooltip = tab_tt
 				145 = {
+					add_extra_state_shared_building_slots = 9
 					add_building_construction = {
 						type = arms_factory
 						level = 9
@@ -2410,6 +2495,7 @@
 				}
 				custom_effect_tooltip = tab_tt
 				145 = {
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = arms_factory
 						level = 4
@@ -2453,6 +2539,7 @@
 				}
 				custom_effect_tooltip = tab_tt
 				145 = { 
+					add_extra_state_shared_building_slots = 6
 					add_building_construction = {
 						type = industrial_complex
 						level = 6
@@ -2476,6 +2563,7 @@
 				}
 				custom_effect_tooltip = tab_tt				
 			145 = {
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = industrial_complex
 					level = 3
@@ -2523,6 +2611,7 @@
 					has_completed_focus = Referendum
 				}
 				145 = { 
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = industrial_complex
 						level = 4
@@ -2738,6 +2827,7 @@
 			}
 			custom_effect_tooltip = tab_tt
 			random_owned_state = { 
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = arms_factory 
 					level = 1
@@ -2745,6 +2835,7 @@
 				}
 			}
 			random_owned_state = { 
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = arms_factory 
 					level = 1
@@ -2773,7 +2864,23 @@
 		}
 		x = 70
 		y = 1
-		completion_reward = { }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = crystal_royal_airforce
+				add_idea = crystal_royal_airforce_2
+			}
+			custom_effect_tooltip = tab_tt
+			air_experience = 50
+			custom_effect_tooltip = tab_tt
+			random_owned_state = { 
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory 
+					level = 1
+					instant_build = yes 
+					}
+				}
+		 }
 	}
 	focus = {
 		id = Restore_the_Crystal_Legions
@@ -3069,7 +3176,23 @@
 		}
 		x = 71
 		y = 2
-		completion_reward = { }
+		completion_reward = { 
+			swap_ideas = {
+				add_idea = crystal_royal_airforce_3
+				remove_idea = crystal_royal_airforce_2
+			}
+			custom_effect_tooltip = tab_tt
+			air_experience = -200	
+			custom_effect_tooltip = tab_tt
+			random_owned_state = { 
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory 
+					level = 1
+					instant_build = yes 
+					}
+				}
+		}
 	}
 	focus = {
 		id = Crystal_Aviation_Initiative
@@ -3080,7 +3203,30 @@
 		}
 		x = 69
 		y = 2
-		completion_reward = { }
+		completion_reward = { 
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2 
+				category = light_air
+				category = medium_air
+				category = heavy_air
+			}
+			custom_effect_tooltip = tab_tt
+			add_tech_bonus = {
+				bonus = 0.50
+				uses = 5
+				category = plane_modules_tech
+			}
+			custom_effect_tooltip = tab_tt
+			random_owned_state = { 
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory 
+					level = 1
+					instant_build = yes 
+					}
+				}
+		}
 	}
 	focus = {
 		id = Wings_Over_the_Empire

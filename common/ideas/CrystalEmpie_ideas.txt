@@ -326,11 +326,11 @@ ideas = {
 			picture = CRY_communist_crystals
 			modifier = {
 				max_command_power = -10
-				political_power_gain = -0.05
+				political_power_gain = -0.10
 				experience_gain_army = 0.02
 				out_of_supply_factor = 0.1
 				supply_consumption_factor = 0.10
-				military_industrial_organization_funds_gain = 0.20
+				military_industrial_organization_funds_gain = 0.10
 				winter_attrition_factor = -1
 				max_dig_in = -3
 				army_fuel_consumption_factor = 0.10
@@ -350,9 +350,38 @@ ideas = {
 				experience_gain_air = -0.05
 				experience_gain_air_factor = -0.15
 				air_accidents = 0.1
-				air_ace_generation_chance_factor = 0.2
+				air_ace_generation_chance_factor = -0.2
 				air_attack_factor = -0.05
 				air_defence_factor = -0.05
+			}
+		}
+	}
+	country = {
+		crystal_royal_airforce_2 = {
+			allowed = {
+				always = no
+			}
+			removal_cost = -1
+			picture = CRY_crystal_royal_airforce
+			modifier = {
+				experience_gain_air = -0.05
+				experience_gain_air_factor = -0.05
+				air_attack_factor = -0.03
+				air_defence_factor = -0.03
+			}
+		}
+	}
+	country = {
+		crystal_royal_airforce_3 = {
+			allowed = {
+				always = no
+			}
+			removal_cost = -1
+			picture = CRY_crystal_royal_airforce
+			modifier = {
+				experience_gain_air_factor = -0.05
+				air_ace_generation_chance_factor = 0.10
+				air_accidents = 0.15
 			}
 		}
 	}
@@ -487,7 +516,7 @@ ideas = {
 				tag = CRY
 			}
 			cost = 100
-			traits = { naval_research_trait } 
+			traits = { GER_Goring_T3 } 
 		}
 	}
 }

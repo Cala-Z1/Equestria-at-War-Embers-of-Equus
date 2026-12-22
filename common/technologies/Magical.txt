@@ -1,26 +1,69 @@
 technologies = {
-	### MAGIC INF ###
-	magical_weapons = {
-		enable_equipments = {
-			magical_equipment_1
-		}
+	### Magic Units ### 
+	pegasi = {
 		enable_subunits = {
-			magical_infantry
-			magical_motorized
+			pegasi
 		}
-		military_police = {
-			suppression_factor = 0.1
+	}
+	### MAGIC INF ###
+	magical_sp_equipment = {
+		enable_equipments = {
+			magic_special_equipment_1
 		}
 		path = {
-			leads_to_tech = magical_weapons1
+			leads_to_tech = magical_weapons
+			research_cost_coeff = -1
+		}
+		path = {
+			leads_to_tech = SP_magical_anti_tank
 			research_cost_coeff = -1
 		}
 		on_research_complete = { }
 		research_cost = 2
 		start_year = 1010
 		folder = {
-			name = Magical_folder
-			position = { x = 4 y = 6 }
+			name = magical_folder
+			position = { x = 1 y = 3 }
+		}
+		on_research_complete = {
+			if = {
+				limit = { has_country_flag = race_pony }
+				set_technology = {
+					pegasi = 1
+					popup = no 
+				}
+			}
+		}
+		categories = {
+			infantry_weapons
+			magical_tech
+		}
+		special_project_specialization = { specialization_land specialization_magical }
+	}
+	magical_weapons = {
+		enable_equipments  = {
+			magical_equipment_0
+		}
+		enable_subunits = {
+			magical_infantry
+			magical_motorized
+		}
+		dependencies = {
+			magical_sp_equipment = 1
+		}
+		path = {
+			leads_to_tech = magical_weapons1
+			research_cost_coeff = -1
+		}
+		path = {
+			leads_to_tech = magical_eq_upgrade
+			research_cost_coeff = -1
+		}
+		research_cost = 2
+		start_year = 1013
+		folder = {
+			name = magical_folder
+			position = { x = 6 y = 5 }
 		}
 		categories = {
 			infantry_weapons
@@ -29,24 +72,94 @@ technologies = {
 		special_project_specialization = { specialization_land specialization_magical }
 	}
 	magical_weapons1 = {
-		enable_equipments = {
-			magical_equipment_2
-		}
+		enable_equipments  = {
+			magical_equipment_1
+		}		
 		dependencies = {
 			magical_weapons = 1
 		}
-		research_cost = 2
-		start_year = 1013
-		folder = {
-			name = Magical_folder
-			position = { x = 1 y = 1 }
+		path = {
+			leads_to_tech = magical_weapons2
+			research_cost_coeff = -1
 		}
-		on_research_complete = { }
+		research_cost = 2
+		start_year = 1014
 		categories = {
 			infantry_weapons
 			magical_tech
 		}
-		special_project_specialization = { specialization_land specialization_magical }
+		folder = {
+			name = magical_folder
+			position = { x = 6 y = 9 }
+		}		
+	}
+	magical_weapons2 = {
+		enable_equipments  = {
+			magical_equipment_2
+		}
+		path = {
+			leads_to_tech = magical_weapons3
+			research_cost_coeff = -1
+		}
+		path = {
+			leads_to_tech = magical_eq_upgrade2
+			research_cost_coeff = -1
+		}
+		dependencies = {
+			magical_weapons1 = 1
+		}
+		research_cost = 2
+		start_year = 1015
+		categories = {
+			infantry_weapons
+			magical_tech
+		}
+		folder = {
+			name = magical_folder
+			position = { x = 6 y = 13 }
+		}		
+	}
+	magical_weapons3 = {
+		enable_equipments  = {
+			magical_equipment_4
+		}
+		dependencies = {
+			magical_weapons2 = 1
+		}
+		research_cost = 2
+		start_year = 1017
+		categories = {
+			infantry_weapons
+			magical_tech
+		}
+		folder = {
+			name = magical_folder
+			position = { x = 6 y = 17 }
+		}		
+	}		
+	magical_eq_upgrade = {
+		dependencies = {
+			magical_weapons = 1
+		}
+		on_research_complete = { }
+		research_cost = 2
+		start_year = 1010
+		folder = {
+			name = magical_folder
+			position = { x = 3 y = 7 }
+		}			
+	}
+	magical_eq_upgrade2 = {
+		dependencies = {
+			magical_weapons2 = 1
+		}
+		on_research_complete = { }
+		research_cost = 2
+		start_year = 1010
+		folder = {
+			name = magical_folder
+			position = { x = 3 y = 15 }
+		}			
 	}
 	### MAGIC ART ###	
 	SP_magical_anti_tank = {
@@ -55,22 +168,27 @@ technologies = {
 				is_special_project_completed = sp:sp_magical_anti_tank
 			}
 		}
-		enable_subunits = {
-			Magical_anti_tank_brigade
-		}
-		enable_equipments = {
-			magical_anit_tank_equipment_1
+		dependencies = {
+			magical_sp_equipment = 1
 		}
 		is_special_project_tech = yes
 		research_cost = 1
 		start_year = 1010
 		path = {
+			leads_to_tech = Magcial_anti_air_1
+			research_cost_coeff = -1
+		}
+		path = {
 			leads_to_tech = Magcial_anti_tank_1
 			research_cost_coeff = -1
 		}
+		path = {
+			leads_to_tech = Magcial_arty_1
+			research_cost_coeff = -1
+		}
 		folder = {
-			name = Magical_folder
-			position = { x =  1 y =  1}
+			name = magical_folder
+			position = { x = -3 y = 5 }
 		}
 		categories = {
 			artillery
@@ -78,5 +196,57 @@ technologies = {
 		}
 	}
 	Magcial_anti_tank_1 = {
+		dependencies = {
+			SP_magical_anti_tank = 1
+		}
+		on_research_complete = { }
+		research_cost = 2
+		start_year = 1014
+		folder = {
+			name = magical_folder
+			position = { x = 0 y = 13 }
+		}		
+		enable_equipments = {
+			magical_anit_tank_equipment_1
+		}
+		enable_subunits = {
+			Magical_anti_tank_brigade
+		}
+	}
+	Magcial_anti_air_1 = {
+		dependencies = {
+			SP_magical_anti_tank = 1
+		}
+		on_research_complete = { }
+		research_cost = 2
+		start_year = 1014
+		folder = {
+			name = magical_folder
+			position = { x = -3 y = 13 }
+		}		
+		enable_equipments = {
+			magical_aa_equipment_1
+		}
+		enable_subunits = {
+			Magical_aa_brigade
+		}
+	}
+	Magcial_arty_1 = {
+		dependencies = {
+			SP_magical_anti_tank = 1
+		}
+		on_research_complete = { }
+		research_cost = 2
+		start_year = 1014
+		folder = {
+			name = magical_folder
+			position = { x = -6 y = 13 }
+		}	
+		enable_equipments = {
+			magical_artillery_equipment_1
+		}	
+		enable_subunits = {
+			Magical_artillery_brigade
+		}
 	}
 }

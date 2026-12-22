@@ -30,6 +30,7 @@
 # I can win
 Capital = 344
 oob = "CrystalEmpire"
+set_country_flag = race_pony 
 set_technology ={
 	starting_industry = 1
 	electronic_mechanical_engineering = 1
@@ -52,6 +53,7 @@ set_technology ={
 	tech_support = 1
 	infantry_weapons1 = 1
 	basic_train = 1
+	heavy_artillery1 = 1wq
 }
 add_breakthrough_progress = {
 	specialization = specialization_magical
@@ -178,6 +180,38 @@ recruit_character = CRY_shadow_stone
 recruit_character = CRY_take_off_cry
 recruit_character = CRY_sweet_snow
 recruit_character = CRY_martini
+
+#### EAW PORT ####
+recruit_character = CRY_reese
+recruit_character = CRY_disputed
+recruit_character = CRY_radiant_hope
+recruit_character = CRY_dusty_ember
+recruit_character = CRY_forest_nutmeg
+recruit_character = CRY_icy_snow
+recruit_character = CRY_cloudie
+recruit_character = CRY_deimos_falafel
+recruit_character = CRY_crystalline
+recruit_character = CRY_flash_sentry
+recruit_character = CRY_solid_shot
+recruit_character = CRY_wondermane
+recruit_character = CRY_ice
+recruit_character = CRY_flurry_heart
+recruit_character = CRY_sakira
+recruit_character = CRY_idol_hooves
+recruit_character = CRY_dust_snowfall
+recruit_character = CRY_ponies_act
+recruit_character = CRY_nlr_finance_expert
+recruit_character = CRY_peyote
+recruit_character = CRY_nlr_entrenchment
+recruit_character = CRY_sunburst
+recruit_character = CRY_lake_frost
+recruit_character = CRY_snow_puff
+recruit_character = CRY_wild_strikes
+recruit_character = CRY_sombra
+recruit_character = CRY_atom 
+recruit_character = CRY_squeeky_hooves
+recruit_character = CRY_misty_night
+recruit_character = CRY_nightmare_moon
 set_rule = {
 	can_generate_female_aces = yes
 	can_generate_female_unit_leaders  = yes

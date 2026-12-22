@@ -1,7 +1,42 @@
 spriteTypes = {
-
+	## MAgical Weapons ##
+	SpriteType = {
+		name = "GFX_Magcial_arty_1_medium"
+		texturefile = "gfx/interface/technologies/EAW_unique_tech_folder/tech_JER_magical_arty.dds"
+	}
+	SpriteType = {
+		name = "GFX_Magcial_anti_tank_1_medium"
+		texturefile = "gfx/interface/technologies/land/artillery/Art_AT_4_SOV_100mm.dds"
+	}
+	SpriteType = {
+		name = "GFX_Magcial_anti_air_1_medium"
+		texturefile = "gfx/interface/technologies/artillery_folder/tech_anti_air_05.dds"
+	}
 	### generic equipment archetypes ###
-
+	SpriteType = {
+		name = "GFX_special_equipment_medium"
+		texturefile = "gfx/interface/technologies/land/special_equipment.dds"
+	}
+	SpriteType = {
+		name = "GFX_magic_special_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/pony_folder/advanced_pegasus_armor.dds"
+	}
+	SpriteType = {
+		name = "GFX_commonwealth_2d_magic_special_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/pony_folder/advanced_pegasus_armor.dds"
+	}
+	SpriteType = {
+		name = "GFX_commonwealth_2d_magical_sp_equipment_medium"
+		texturefile = "gfx/interface/technologies/pony_folder/advanced_pegasus_armor.dds"
+	}
+	SpriteType = {
+		name = "GFX_commonwealth_2d_magical_sp_equipment_medium"
+		texturefile = "gfx/interface/technologies/pony_folder/advanced_pegasus_armor.dds"
+	}		
+	SpriteType = {
+		name = "GFX_radio_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/land/radio_equipment_equipment.tga"
+	}
 	SpriteType = {
 		name = "GFX_archetype_heavy_fighter_equipment_medium"
 		texturefile = "gfx/interface/archetypes/archetype_heavy_fighter_equipment.dds"

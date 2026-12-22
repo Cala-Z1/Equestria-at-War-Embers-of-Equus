@@ -171,7 +171,7 @@ technologies = {
 			tank_module_camouflage_net
 		}
 		enable_equipments = {
-			heavy_tank_chassis_1940
+			heavy_tank_chassis_1941
 		}
 		research_cost = 2
 		start_year = 1011
@@ -319,7 +319,7 @@ technologies = {
 		start_year = 900
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -1 y = @1007}
+			position = { x = 1 y = @1007}
 		}
 	}
 	suspension_1 = {
@@ -349,7 +349,7 @@ technologies = {
 		start_year = 1008
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -1 y = @1009}
+			position = { x = 1 y = @1009}
 		}		
 	}
 	suspension_2 = {
@@ -367,7 +367,7 @@ technologies = {
 		start_year = 1010
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -1 y = @1011}
+			position = { x = 1 y = @1011}
 		}		
 	}
 	engine_1 = {
@@ -382,7 +382,7 @@ technologies = {
 		start_year = 1007
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 1 y = @1008 }
+			position = { x = 3 y = @1008 }
 		}
 	}
 	mechanical_charging = {
@@ -400,7 +400,7 @@ technologies = {
 		start_year = 1009
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 1 y = @1009 }
+			position = { x = 3 y = @1009 }
 		}
 		categories = {
 			armor
@@ -420,7 +420,7 @@ technologies = {
 		start_year = 1011
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 1 y = @1011 }
+			position = { x = 3 y = @1011 }
 		}
 		categories = {
 			armor
@@ -436,7 +436,7 @@ technologies = {
 		start_year = 1015
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 1 y = @1012 }
+			position = { x = 3 y = @1012 }
 		}
 		categories = { armor
 			tank_upgrade
@@ -604,7 +604,7 @@ technologies = {
 		start_year = 900
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -6 y = @989 }
+			position = { x = -4 y = @989 }
 		}	
 		categories = { all_armour
 			cat_light_armor
@@ -621,7 +621,7 @@ technologies = {
 		start_year = 1007
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -6 y = @1007 }
+			position = { x = -4 y = @1007 }
 		}
 		recon = {
 			recon = 0.5
@@ -650,7 +650,7 @@ technologies = {
 		start_year = 1008
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -6 y = 4 }
+			position = { x = -4 y = 4 }
 		}
 		recon = {
 			recon = 0.5
@@ -680,7 +680,7 @@ technologies = {
 		start_year = 1012
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -6 y = 7 }
+			position = { x = -4 y = 7 }
 		}
 	
 		recon = {
@@ -707,7 +707,7 @@ technologies = {
 		start_year = 1012
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -6 y = @1012 }
+			position = { x = -4 y = @1012 }
 		}	
 		recon = {
 			recon = 0.5
@@ -743,7 +743,7 @@ technologies = {
 		start_year = 1936
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -9 y = @989 }
+			position = { x = -7 y = @989 }
 		}	
 		categories = { all_armour
 			motorized_equipment			
@@ -765,7 +765,7 @@ technologies = {
 		start_year = 1011
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -9 y = @1010 }
+			position = { x = -7 y = @1010 }
 		}		
 		categories = { all_armour
 			motorized_equipment
@@ -784,7 +784,7 @@ technologies = {
 		start_year = 1014
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -9 y = 9 }
+			position = { x = -7 y = 9 }
 		}				
 		categories = { all_armour
 			motorized_equipment
@@ -799,7 +799,7 @@ technologies = {
 		start_year = 1016
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -9 y = 11 }
+			position = { x = -7 y = 11 }
 		}		
 		categories = { all_armour
 			motorized_equipment

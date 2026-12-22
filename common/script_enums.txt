@@ -24,6 +24,12 @@ script_enum_equipment_bonus_type = {
 	magical_equipment_2
 	magical_equipment_3
 	magical_equipment_4
+	magic_special_equipment
+	magic_special_equipment_1
+	magical_anit_tank_equipment
+	magical_anit_tank_equipment_1
+	magical_aa_equipment
+	magical_aa_equipment_1
 	
 	## Artillery Equipment ##
 	artillery_equipment
@@ -897,6 +903,8 @@ script_enum_equipment_stat = {
 	air_defence
 	air_attack
 	air_agility
+	land_cruiser
+	max_strength_factor
 	air_bombing
 	air_superiority
 	naval_strike_attack

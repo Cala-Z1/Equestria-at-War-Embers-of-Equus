@@ -1,0 +1,80 @@
+defined_text = {
+    name = GetCRY5YPMilSpeed
+    text = {
+        trigger = { NOT = { check_variable = { CRY_production_speed_arms_factory_factor_variable = 0 } } }
+        localization_key = CRY_5yp_mil_speed
+    }
+    text = { localization_key = CRY_empty }
+}
+
+defined_text = {
+    name = GetCRY5YPCivSpeed
+    text = {
+        trigger = { NOT = { check_variable = { CRY_production_speed_industrial_complex_factor_variable = 0 } } }
+        localization_key = CRY_5yp_civ_speed
+    }
+    text = { localization_key = CRY_empty }
+}
+
+defined_text = {
+    name = GetCRY5YPConsumerGoods
+    text = {
+        trigger = { NOT = { check_variable = { CRY_five_year_plan_consumer_goods_expected_value_variable = 0 } } }
+        localization_key = CRY_5yp_consumer_goods
+    }
+    text = { localization_key = CRY_empty }
+}
+
+defined_text = {
+    name = GetCRY5YPResearchSpeed
+    text = {
+        trigger = { NOT = { check_variable = { CRY_research_speed_factor_variable = 0 } } }
+        localization_key = CRY_5yp_research_speed
+    }
+    text = { localization_key = CRY_empty }
+}
+
+defined_text = {
+    name = GetCRY5YPResources
+    text = {
+        trigger = { NOT = { check_variable = { CRY_five_year_plan_resources_gain_efficiency_variable = 0 } } }
+        localization_key = CRY_5yp_resources
+    }
+    text = { localization_key = CRY_empty }
+}
+
+defined_text = {
+    name = GetCRY5YPCap
+    text = {
+        trigger = { NOT = { check_variable = { CRY_five_year_plan_cap_variable = 0 } } }
+        localization_key = CRY_5yp_cap
+    }
+    text = { localization_key = CRY_empty }
+}
+
+defined_text = {
+    name = GetCRY5YPBase
+    text = {
+        trigger = { NOT = { check_variable = { CRY_five_year_plan_base_variable = 0 } } }
+        localization_key = CRY_5yp_base
+    }
+    text = { localization_key = CRY_empty }
+}
+
+defined_text = {
+    name = GetCRY5YPGain
+    text = {
+        trigger = { NOT = { check_variable = { CRY_five_year_plan_gain_variable = 0 } } }
+        localization_key = CRY_5yp_gain
+    }
+    text = { localization_key = CRY_empty }
+}
+
+defined_text = {
+    name = GetCRY5YPOutput
+    text = {
+        trigger = { NOT = { check_variable = { CRY_five_year_plan_output_variable = 0 } } }
+        localization_key = CRY_5yp_output
+    }
+    text = { localization_key = CRY_empty }
+}

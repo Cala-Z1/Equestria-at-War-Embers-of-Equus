@@ -887,59 +887,7 @@ generic_escort_ship_organization = {
 	icon = GFX_idea_generic_naval_manufacturer_1
 
 	allowed = {
-		NOT = { OR = { tag = GER tag = SLO tag = RCC tag = EFR tag = ENG tag = SOV tag = FRA tag = ITA tag = JAP tag = USA tag = CAN tag = SWE tag = HUN tag = CZE tag = ROM tag = YUG tag = POR tag = GRE tag = TUR tag = LAT always = no } }
-		NOT = { OR = { tag = SPR tag = SPN tag = SPA tag = SPB tag = SPC tag = SPD } }
-		NOT = {
-			AND = {
-				tag = POL
-				OR = {
-					has_dlc = "Poland: United and Ready"
-					has_dlc = "No Step Back"
-				}
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = AST tag = NZL tag = RAJ }
-				has_dlc = "Together for Victory"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = PRC tag = MAN always = no always = no always = no always = no always = no tag = MEN }
-				has_dlc = "Waking the Tiger"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = MEX tag = HOL }
-				has_dlc = "Man the Guns"
-			}
-		}
-		NOT = {
-			AND = {
-				tag = BUL
-				has_dlc = "Battle for the Bosporus"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { always = no  tag = LAT }
-				has_dlc = "No Step Back"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = ETH tag = SWI }
-				has_dlc = "By Blood Alone"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = FIN tag = NOR tag = DEN tag = SWE always = no }
-				has_dlc = "Arms Against Tyranny"
-			}
-		}
+
 	}
 
 	equipment_type = {
@@ -2450,47 +2398,7 @@ generic_general_aircraft_organization = {
 	icon = GFX_idea_generic_air_manufacturer_1
 
 	allowed = {
-		NOT = { OR = { tag = GER tag = SLO tag = RCC tag = ENG tag = SOV tag = FRA tag = ITA tag = JAP tag = USA tag = CAN tag = YUG tag = ROM tag = CZE tag = HUN tag = CHI tag = MAN tag = HOL tag = BUL tag = GRE tag = TUR tag = LAT always = no } }
-		NOT = { tag = SPR tag = SPN tag = SPA tag = SPB tag = SPC tag = SPD }
-		NOT = {
-			AND = {
-				tag = POL
-				OR = {
-					has_dlc = "Poland: United and Ready"
-					has_dlc = "No Step Back"
-				}
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = PRC always = no always = no always = no always = no always = no tag = MEN }
-				has_dlc = "Waking the Tiger"
-			}
-		}
-		NOT = {
-			AND = {
-				tag = MEX
-				has_dlc = "Man the Guns"
-			}
-		}
-		NOT = {
-			AND = {
-				tag = POR
-				has_dlc = "La Resistance"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = ETH tag = SWI }
-				has_dlc = "By Blood Alone"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = FIN tag = NOR tag = DEN  tag = SWE }
-				has_dlc = "Arms Against Tyranny"
-			}
-		}
+
 	}
 
 	equipment_type = {
@@ -5176,7 +5084,7 @@ generic_artillery_organization = {
 	icon = GFX_idea_generic_artillery_manufacturer_2
 
 	allowed = {
-		always = no # Archetype only - countries using it have their own verisons
+		always = yes # Archetype only - countries using it have their own verisons
 	}
 	equipment_type = {
 		mio_cat_eq_all_arty
@@ -6091,7 +5999,7 @@ generic_infantry_equipment_organization = {
 	icon = GFX_idea_generic_infantry_equipment_manufacturer_2
 
 	allowed = {
-		always = no # Archetype only - countries using it have their own verisons
+		always = yes # Archetype only - countries using it have their own verisons
 	}
 	equipment_type = {
 		infantry_equipment
@@ -6887,10 +6795,7 @@ advanced_inf_eq_manufacturer2 = {
 		relative_position_id = hpmg
 	    any_parent = { hpmg }
 		available = {
-			USA = {
-				has_completed_focus = USA_fight_fascists_with_fire_2
-				
-				}
+
 		}
 		equipment_bonus = {
 			soft_attack = 0.07
@@ -7135,7 +7040,7 @@ generic_mechanized_designer = {
 	icon = GFX_idea_hanomag
 
 	allowed = {	
-		always = no # Archetype only - countries using it have their own verisons
+		always = yes # Archetype only - countries using it have their own verisons
 	}
 
 	equipment_type = { mechanized_equipment amphibious_mechanized_equipment }
@@ -7408,7 +7313,7 @@ generic_armored_car_organization = {
 	icon = GFX_idea_generic_tank_manufacturer_1
 
 	allowed = {
-		always = no # Archetype only - countries using it have their own verisons
+		always = yes # Archetype only - countries using it have their own verisons
 	}
 
 	equipment_type = { armored_cars_equipment }
@@ -7703,7 +7608,7 @@ generic_motorized_mechanized_organization = {
 	icon = GFX_idea_generic_motorized_equipment_manufacturer_3
 
 	allowed = {
-		always = no # Archetype only - countries using it have their own verisons
+		always = yes # Archetype only - countries using it have their own verisons
 	}
 
 

@@ -1820,13 +1820,9 @@ leader_traits = {
 		sprite = 2
 		air_ace_generation_chance_factor = 0.10
 		air_accidents_factor = -0.05
-		
 		experience_gain_air = 0.15
 		experience_gain_air_factor = 0.05
-		
 		production_speed_air_base_factor = 0.15
-		
-
 	}
 	
 	GER_Goebbels = {
@@ -2719,8 +2715,6 @@ leader_traits = {
 		line_change_production_efficiency_factor = -0.05
 		production_speed_arms_factory_factor = -0.15
 		consumer_goods_expected_value = -0.05
-		
-
 	}
 
 	guns_over_butter_advocate = {

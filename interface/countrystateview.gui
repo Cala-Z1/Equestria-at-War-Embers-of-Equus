@@ -407,7 +407,6 @@ guiTypes = {
 				max_slots_horizontal = 7
 				max_slots_vertical = 1
 			}
-		}	
 		containerWindowType = {
 				name = "custom_icon_container"
 				size = { width=100% height=100% }
@@ -451,6 +450,7 @@ guiTypes = {
 				max_slots_horizontal = 7
 				max_slots_vertical = 1
 			}
+		}	
 		}	
 		buttonType = {
 			name = "close_button"

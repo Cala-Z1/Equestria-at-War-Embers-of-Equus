@@ -337,7 +337,7 @@ technology_folders = {
 	electronics_folder = {
 		ledger = civilian
 	}
-	Magical_folder = {
+	magical_folder = {
 		ledger = army
 	}
 	special_forces_doctrine_folder = {

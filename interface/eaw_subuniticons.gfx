@@ -20,7 +20,7 @@ spriteTypes = {
 	spriteType = { name = "GFX_unit_spirit_warriors_icon_medium"						textureFile = "gfx/interface/counters/divisions_large/unit_spirit_warriors_icon.dds" noOfFrames = 2 }
     spriteType = { name = "GFX_unit_panzerbar_icon_medium"						textureFile = "gfx/interface/counters/divisions_large/unit_windigo_horrors_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_magical_panzerbar_icon_medium"						textureFile = "gfx/interface/counters/divisions_large/unit_magical_panzerbar_icon.dds" noOfFrames = 2 }
-	spriteType = { name = "GFX_unit_magical_artillery_icon_medium"						textureFile = "gfx/interface/counters/divisions_large/unit_magical_artillery_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_Magical_artillery_brigade_icon_medium"						textureFile = "gfx/interface/counters/divisions_large/unit_magical_artillery_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_magical_tank_detachment_icon_medium"						textureFile = "gfx/interface/counters/divisions_large/unit_magical_tonks_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_modern_flame_tank_icon_medium"						textureFile = "gfx/interface/counters/divisions_large/unit_engineer_armored_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_super_heavy_flame_tank_icon_medium"						textureFile = "gfx/interface/counters/divisions_large/unit_super_heavy_flamethrower_tank_icon.dds" noOfFrames = 2 }
@@ -47,7 +47,7 @@ spriteTypes = {
 	spriteType = { name = "GFX_unit_spirit_grenadier_company_icon_medium"						textureFile = "gfx/interface/counters/divisions_large/support_unit_spirit_grenadiers_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_magical_shock_company_icon_medium"						textureFile = "gfx/interface/counters/divisions_large/support_unit_amsb_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_hovercraft_pioneers_icon_medium"						textureFile = "gfx/interface/counters/divisions_large/support_unit_hovercraft_icon.dds" noOfFrames = 2 }
-	spriteType = { name = "GFX_unit_self_propelled_super_heavy_anti_air_icon_medium"						textureFile = "gfx/interface/counters/divisions_large/support_unit_super_heavy_aa_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_Magical_aa_brigade_icon_medium"						textureFile = "gfx/interface/counters/divisions_large/support_unit_super_heavy_aa_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_saurian_battalion_icon_medium"								texturefile = "gfx/interface/counters/divisions_large/custom_template_komodo.dds" noOfFrames = 2}
 	spriteType = { name = "GFX_unit_hq_support_unicorn_teleporters_icon_medium"								texturefile = "gfx/interface/counters/divisions_large/support_unit_unicorn_company_icon.dds" noOfFrames = 2}
 	spriteType = { name = "GFX_unit_hq_support_knightly_chapter_icon_medium"								texturefile = "gfx/interface/counters/divisions_large/support_unit_knights_icon.dds" noOfFrames = 2}
@@ -75,7 +75,7 @@ spriteTypes = {
 	spriteType = { name = "GFX_unit_spirit_warriors_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_spirit_warriors_icon.dds" noOfFrames = 2 }
     spriteType = { name = "GFX_unit_panzerbar_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_windigo_horrors_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_magical_panzerbar_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_magical_panzerbar_icon.dds" noOfFrames = 2 }
-	spriteType = { name = "GFX_unit_magical_artillery_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_magical_artillery_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_Magical_artillery_brigade_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_magical_artillery_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_magical_tank_detachment_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_magical_tonks_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_modern_flame_tank_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_engineer_armored_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_super_heavy_flame_tank_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_super_heavy_flamethrower_tank_icon.dds" noOfFrames = 2 }
@@ -377,8 +377,8 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = "GFX_unit_magical_artillery_icon_small"
-		texturefile = "gfx/texticons/unit_magical_artillery_icon_small.dds"
+		name = "GFX_unit_Magical_artillery_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_Magical_artillery_brigade_small.dds"
 		legacy_lazy_load = no
 		noOfFrames = 2
 	}
@@ -389,8 +389,8 @@ spriteTypes = {
 		noOfFrames = 2
 	}
 	spriteType = {
-		name = "GFX_nato_unit_magical_artillery_icon_small"
-		texturefile = "gfx/texticons/nato_unit_magical_artillery_icon_small.dds"
+		name = "GFX_nato_unit_Magical_artillery_brigade_icon_small"
+		texturefile = "gfx/texticons/nato_unit_Magical_artillery_brigade_small.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
